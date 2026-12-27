@@ -1,0 +1,10 @@
+.env
+**/.env
+node_modules/
+**/node_modules/
+.expo/
+**/.expo/
+dist/
+web-build/
+
+.bolt/

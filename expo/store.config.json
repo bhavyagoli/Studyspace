@@ -1,0 +1,34 @@
+{
+  "configVersion": 0,
+  "apple": {
+    "info": {
+      "en-US": {
+        "title": "Studyspace: Study Planner",
+        "subtitle": "Timer, Tasks & Assignments",
+        "description": "Keep your study life in one calm place.\n\nStudyspace brings your study timer, daily tasks, assignments and habits together, so you always know what to do next.\n\nSee your day at a glance. The home screen shows how many minutes you have studied today, what is due soon, and your progress over the last 7 days. When every task for today is ticked off, you will see it right away.\n\nFocus with the study timer. Start a session, work, and watch your time for today add up.\n\nStay on top of deadlines. Add assignments, check them off, and keep an eye on what is due soon.\n\nPlan your day with tasks. Capture what needs doing and tick it off as you go.\n\nBuild routines that last. Track the habits that support your studying and see them stay consistent.\n\nStudyspace is simple, clear and made to help you show up for your work every day.",
+        "keywords": [
+          "homework",
+          "focus",
+          "habit",
+          "school",
+          "student",
+          "deadline",
+          "productivity",
+          "college",
+          "routine",
+          "pomodoro"
+        ],
+        "promoText": ""
+      }
+    }
+  },
+  "play": {
+    "info": {
+      "en-US": {
+        "title": "Studyspace: Study Planner",
+        "shortDescription": "Study timer, tasks, assignments and habits in one simple planner.",
+        "fullDescription": "Studyspace is a study planner that keeps your timer, tasks, assignments and habits together, so planning your day takes less effort and studying gets more of your attention.\n\nStart each day with a clear overview. The home screen shows how many minutes you have studied today, which assignments are due soon, and how your study time looked over the last 7 days. Once every task for today is ticked off, the app lets you know.\n\nFOCUS WITH THE STUDY TIMER\nOpen the timer, begin a session and concentrate on your work. Your total for today is always visible, which makes it easy to see how far you have come.\n\nTRACK ASSIGNMENTS AND DEADLINES\nKeep every assignment in one list and check it off when it is finished. The due soon view highlights what needs attention first, so deadlines stop sneaking up on you.\n\nORGANIZE DAILY TASKS\nWrite down what you need to do and tick items off as you go. A short, honest to-do list for the day is often the best way to start a study session.\n\nBUILD GOOD HABITS\nFollow the routines that support your learning, such as reading, revision or practice. Seeing them add up helps you stay consistent from week to week.\n\nBUILT FOR STUDENTS\nWhether you are at school, college or learning on your own, this planner gives you a simple structure for homework, revision and exam preparation. There is nothing complicated to set up: open it, add what matters, and get started.\n\nDownload Studyspace and bring your timer, tasks, assignments and habits into one calm, organized place."
+      }
+    }
+  }
+}
